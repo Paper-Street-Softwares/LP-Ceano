@@ -14,16 +14,10 @@
 @tailwind components;
 @tailwind utilities;
 
-
 body {
-  background-color: #fff !important;
+  background-color: #f7f7f7 !important;
   color: #000 !important;
 }
-
-
-
-
-
 
 .unfix-ios-bg {
   @supports (-webkit-touch-callout: none) {
@@ -208,4 +202,3 @@ body {
   height: 50px !important;
   flex-shrink: 0 !important; /* Impede que o botão diminua se o tooltip aumentar */
 }
-

@@ -156,18 +156,16 @@ export default function Panoramica({ appDownloadButtons }) {
         </div>
         {/* desktop */}
         <div
-          className="hidden w-full bg-top bg-repeat bg-cover font-mainFont desktop1:flex desktop1:justify-center "
+          className="hidden w-full bg-top bg-no-repeat bg-cover font-mainFont desktop1:flex desktop1:justify-center max-w-[2000px] m-auto"
           style={{
             backgroundImage: `url(${
               window.innerWidth < 1024
-                ? content.texts.hero.heroImgPhone
+                ? content.texts.hero.heroImg
                 : content.texts.hero.heroImg
             })`,
           }}
         >
           <SectionArea paddingTopAndBottom={false} className="relative">
-            <div className="absolute inset-0 w-[65%] h-full bg-gradient-to-r from-bgFixedLight to-transparent" />
-
             <SectionWrapper>
               <div className="relative z-10 flex w-full items-left pt-[36px] desktop1:py-[90px] desktop2:pb-[90px] ">
                 <div className="w-full text-secondary ">
